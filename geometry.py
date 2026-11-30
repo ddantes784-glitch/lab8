@@ -10,6 +10,7 @@ def rectangle_area(a, b):
 def triangle_area(base, height):
     s = (base*height)/2
     return s
-print(circle_area(5))
-print(rectangle_area(4, 6))
-print(triangle_area(10, 5))
+def power(base, exp):
+    if exp == 0:
+        return 1
+    return base * power(base, exp-1)
