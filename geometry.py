@@ -10,7 +10,3 @@ def rectangle_area(a, b):
 def triangle_area(base, height):
     s = (base*height)/2
     return s
-def power(base, exp):
-    if exp == 0:
-        return 1
-    return base * power(base, exp-1)
