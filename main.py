@@ -1,12 +1,3 @@
-cache = {
-    0: 0, 
-    1: 1
-    }
-def fibonacci(n):
-    if n in cache:
-        return cache[n]
-    else:
-        cache[n] = fibonacci(n-1) + fibonacci(n-2)
-        return cache[n]
-print(fibonacci(4))
-print(cache)
+words = ["pear", "banana", "fig", "apple", "kiwi", "plum"]
+itog = sorted(words, key=lambda word: (len(word), word))
+print(itog)
